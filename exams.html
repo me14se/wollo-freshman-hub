@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Exams | Wollo Freshman Hub</title>
+    <link rel="stylesheet" href="wollo.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Wollo Freshman Hub</div>
+
+        <nav>
+            <a href="wollo.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="materials.html">Materials</a>
+            <a href="questions.html">Questions</a>
+            <a href="exams.html" class="active">Mock Exams</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="mock-exams">
+
+            <div class="section-heading">
+                <h2>Mock Examinations</h2>
+                <p>Prepare yourself with practice examinations.</p>
+            </div>
+
+            <div class="exam-grid">
+
+                <div class="exam-card">
+                    <h3>Mathematics Mock Exam</h3>
+                    <p>Course: Mathematics</p>
+                    <p>Questions: 3</p>
+                    <p>Duration: 30 minutes</p>
+                    <button onclick="startExam('Mathematics')">
+                        Start Exam
+                    </button>
+                </div>
+
+                <div class="exam-card">
+                    <h3>Physics Mock Exam</h3>
+                    <p>Course: Physics</p>
+                    <p>Questions: 3</p>
+                    <p>Duration: 30 minutes</p>
+                    <button onclick="startExam('Physics')">
+                        Start Exam
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+<section id="exam-screen" class="exam-screen" hidden>
+
+            <div class="exam-header">
+              <div class="answer-progress">
+    <p>Answered: <span id="answered-count">0</span></p>
+
+    <p>Remaining: <span id="remaining-count">3</span></p>
+</div>  
+                <h2 id="exam-course">Mock Examination</h2>
+                <div class="exam-timer">
+                    Time Remaining: <span id="timer">30:00</span>
+                </div>
+            </div>
+            <div class="question-navigation">
+    <h3>Question Navigation</h3>
+    <div id="question-buttons"></div>
+</div>
+
+            <div class="exam-progress">
+           <p>Question <span id="question-number">1</span></p>
+            </div>
+
+            <div class="exam-question-card">
+                <h3 id="exam-question"></h3>
+                <div id="exam-options" class="exam-options"></div>
+            </div>
+
+            <div class="exam-navigation">
+    <button id="previous-btn" onclick="previousQuestion()">Previous</button>
+
+    <button id="next-btn" onclick="nextQuestion()">Next</button>
+
+    <button id="submit-btn" onclick="submitExam()">Submit Exam</button>
+</div>
+
+        </section>
+
+    </main>
+
+    <script src="wollo.js"></script>
+</body>
+</html>

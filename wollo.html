@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wollo freshman hub</title>
+    <link rel="stylesheet" href="wollo.css">
+</head>
+<body>
+    <h1>welcome to wollo freshman hub</h1>
+    <p>your learning partner at wollo university</p>
+    <header class="navbar">
+        <nav>
+                <a href="index.html">Home</a>
+                <a href="#courses">Courses</a></li>
+                <a href="#materials">study material</a>
+                <a href="#questions">questions</a>
+            
+        </nav>
+        <div class="nav-buttons">
+            <a href="#login" class="login-btn">Login</a>
+             <a href="#register" class="register-btn">Register</a>
+
+        </div>
+    </header>
+
+<main>
+
+    <section class="hero">
+
+        <h1>
+            Learn Better.<br>
+            Prepare Smarter.
+        </h1>
+
+        <p>
+            Access study notes, practice questions,
+            and mock examinations for Wollo University
+            freshman students.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#courses" class="primary-btn">
+                Explore Courses
+            </a>
+
+            <a href="#materials" class="secondary-btn">
+                Study Materials
+            </a>
+        </div>
+
+    </section>
+
+</main>
+
+<section class="courses" id="courses">
+
+    <div class="section-heading">
+        <h2>Explore Your Courses</h2>
+
+        <p>
+            Find learning materials and practice questions
+            for your freshman courses.
+        </p>
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <h3>Mathematics</h3>
+            <p>Study notes and practice questions.</p>
+            <a href="#">Explore Course →</a>
+        </div>
+
+        <div class="course-card">
+            <h3>Communicative English</h3>
+            <p>Improve your English skills and knowledge.</p>
+            <a href="#">Explore Course →</a>
+        </div>
+
+        <div class="course-card">
+            <h3>Physics</h3>
+            <p>Learn concepts and solve practice problems.</p>
+            <a href="#">Explore Course →</a>
+        </div>
+
+        <div class="course-card">
+            <h3>Critical Thinking</h3>
+            <p>Develop reasoning and analytical skills.</p>
+            <a href="#">Explore Course →</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Study Materials Section -->
+<section class="materials" id="materials">
+
+    <div class="section-heading">
+        <h2>Study Materials</h2>
+
+        <p>
+            Find notes and learning resources
+            prepared for your freshman courses.
+        </p>
+    </div>
+
+    <div class="material-list">
+
+        <div class="material-card">
+            <div>
+                <h3>Mathematics — Study Notes</h3>
+                <p>Unit 1 · Introduction to Mathematics</p>
+            </div>
+
+            <a href="#">View Material</a>
+        </div>
+
+        <div class="material-card">
+            <div>
+                <h3>Physics — Study Notes</h3>
+                <p>Unit 1 · Introduction to Physics</p>
+            </div>
+
+            <a href="#">View Material</a>
+        </div>
+
+        <div class="material-card">
+            <div>
+                <h3>Communicative English — Notes</h3>
+                <p>Unit 1 · Reading and Writing</p>
+            </div>
+
+            <a href="#">View Material</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Questions and Answers Section -->
+<section class="questions" id="questions">
+
+    <div class="section-heading">
+        <h2>Practice Questions</h2>
+
+        <p>
+            Test your understanding with freshman practice questions.
+        </p>
+    </div>
+
+    <div class="question-card">
+
+        <span class="question-course">Mathematics · Unit 1</span>
+
+        <h3>
+            Which of the following is a natural number?
+        </h3>
+
+        <div class="answer-options">
+
+            <label>
+                <input type="radio" name="question1" value="a">
+                -3
+            </label>
+
+            <label>
+                <input type="radio" name="question1" value="b">
+                0
+            </label>
+
+            <label>
+                <input type="radio" name="question1" value="c">
+                5
+            </label>
+
+            <label>
+                <input type="radio" name="question1" value="d">
+                -7
+            </label>
+
+        </div>
+
+        <button type="button" onclick="checkAnswer()">
+            Check Answer
+        </button>
+
+        <p id="answer-result"></p>
+
+    </div>
+
+</section>
+
+<!-- Mock Examinations Section -->
+<section class="mock-exams" id="mock-exams">
+
+    <div class="section-heading">
+        <h2>Mock Examinations</h2>
+
+        <p>
+            Prepare for your exams with practice tests.
+        </p>
+    </div>
+
+    <div class="exam-grid">
+
+        <div class="exam-card">
+            <span class="exam-label">Mathematics</span>
+
+            <h3>Mathematics Mock Exam 1</h3>
+
+            <p>20 Questions</p>
+            <p>30 Minutes</p>
+
+            <button type="button" onclick="startExam('Mathematics')">
+                Start Exam
+            </button>
+        </div>
+
+        <div class="exam-card">
+            <span class="exam-label">Physics</span>
+
+            <h3>Physics Mock Exam 1</h3>
+
+            <p>20 Questions</p>
+            <p>30 Minutes</p>
+
+            <button type="button" onclick="startExam('Physics')">
+                Start Exam
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<!-- Examination Screen -->
+<section class="exam-screen" id="exam-screen" hidden>
+
+    <div class="exam-header">
+        <div>
+            <h2 id="exam-course">Mathematics Examination</h2>
+            <p>Wollo Freshman Hub</p>
+        </div>
+
+        <div class="exam-timer">
+            Time left: <span id="timer">30:00</span>
+        </div>
+    </div>
+
+    <div class="exam-progress">
+        <p>Question <span id="question-number">1</span> of 3</p>
+    </div>
+
+    <div class="exam-question-card">
+
+        <h3 id="exam-question">
+            Which of the following is a natural number?
+        </h3>
+
+        <div class="exam-options" id="exam-options">
+
+            <label>
+                <input type="radio" name="exam-answer" value="a">
+                -3
+            </label>
+
+            <label>
+                <input type="radio" name="exam-answer" value="b">
+                0
+            </label>
+
+            <label>
+                <input type="radio" name="exam-answer" value="c">
+                5
+            </label>
+
+            <label>
+                <input type="radio" name="exam-answer" value="d">
+                -7
+            </label>
+
+        </div>
+
+    </div>
+
+    <div class="exam-navigation">
+
+        <button type="button" id="previous-btn" onclick="previousQuestion()">
+            Previous
+        </button>
+
+        <button type="button" id="next-btn" onclick="nextQuestion()">
+            Next
+        </button>
+
+        <button type="button" id="submit-btn" onclick="submitExam()">
+            Submit Exam
+        </button>
+
+    </div>
+
+</section>
+
+ <script src="wollo.js"></script>
+</body>
+</html>

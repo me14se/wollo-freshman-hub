@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Questions | Wollo Freshman Hub</title>
+    <link rel="stylesheet" href="wollo.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Wollo Freshman Hub</div>
+
+        <nav>
+            <a href="wollo.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="materials.html">Materials</a>
+            <a href="questions.html" class="active">Questions</a>
+            <a href="exams.html">Mock Exams</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="questions">
+
+            <div class="section-heading">
+                <h2>Practice Questions</h2>
+                <p>Test your understanding and improve your knowledge.</p>
+            </div>
+
+            <div class="question-card">
+
+                <p class="question-course">Mathematics</p>
+
+                <h3>
+                    Which of the following is a natural number?
+                </h3>
+
+                <div class="answer-options">
+
+                    <label>
+                        <input type="radio" name="question1" value="a">
+                        -3
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="b">
+                        -5
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="c">
+                        5
+                    </label>
+
+                    <label>
+                        <input type="radio" name="question1" value="d">
+                        -7
+                    </label>
+
+                </div>
+
+                <button onclick="checkAnswer()">Check Answer</button>
+
+                <p id="answer-result"></p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="wollo.js"></script>
+</body>
+</html>
